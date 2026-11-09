@@ -1,1 +1,3 @@
 Module 9 AI application
+
+I built a mock AI recommendation system for my book tracker application that would recommend other books to add to the book tracker based on if it finds books of a certain kind, like fantasy or classic books, already existing within the book tracker and added it to the menu functionality of application. The mock AI system works by taking example books and lumping them into categories based on genre. If the system finds a book that matches one of the example books, then a boolean statement would be made true. If a boolean statement for a specific genre is made true, then another book not already tracked will be recommended to the user, printing out the name, author, and reason for why its recommended.
