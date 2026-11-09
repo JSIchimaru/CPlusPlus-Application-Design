@@ -1,1 +1,3 @@
 Module 8 input validation
+
+Input validation is primarily added through the functions getNonEmptyString, getValidYear, and getPositiveNumber which make sure that any input for author or book title isn't empty or just spaces, a year given for a publication year makes logical sense, and any number inputted for IDs or years are positive and thus make sense. The main menu also checks that the user is inputting a number associated with an option and the addBook function checks if the array has reached its maximum capacity of MAX_BOOKS. The program also checks the CSV file when loading books from it for any empty authors or titles and valid publication years. 
